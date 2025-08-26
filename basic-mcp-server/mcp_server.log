@@ -1,0 +1,8 @@
+2025-08-24 20:42:05,275 - server_module - INFO - === MCP SERVER STARTING ===
+2025-08-24 20:42:05,276 - server_module - INFO - Working directory: /Users/a/Documents/dev/mcp/kodekloud/basic-mcp-server
+2025-08-24 20:42:05,277 - server_module - INFO - Log file location: mcp_server.log
+2025-08-24 20:42:16,359 - server_module - INFO - === MCP SERVER STARTING ===
+2025-08-24 20:42:16,360 - server_module - INFO - Working directory: /Users/a/Documents/dev/mcp/kodekloud/basic-mcp-server
+2025-08-24 20:42:16,361 - server_module - INFO - Log file location: mcp_server.log
+2025-08-24 20:42:24,328 - server_module - INFO - Adding 5 and 1
+2025-08-24 20:42:24,328 - server_module - INFO - Result is 6
